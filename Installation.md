@@ -1,5 +1,3 @@
-# Installation
- 
 ## Requirements
  
 | Dependency        | Version                | Side   | Required   |
