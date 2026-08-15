@@ -8,7 +8,8 @@ Config file: `rpessentials-professions.toml`.
 - **Global restrictions** apply to every player by default: blocked crafts, unbreakable blocks, blocked item use, blocked equipment, and container access restrictions.
 - **Profession overrides** grant a specific profession permission to bypass a global restriction.
 - Wildcard patterns are supported everywhere, for example `minecraft:*_pickaxe` matches every pickaxe.
-## Config format
+
+# Config format
  
 ```
 professions            = id;DisplayName;§ColorCode
