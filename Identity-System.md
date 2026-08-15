@@ -34,7 +34,7 @@ Persistent RP nicknames, fully integrated across chat, TabList, nametags and pri
 - `/whois <nickname>` lets staff reverse look up the real username and UUID behind a nickname.
 - Players can optionally set their own nickname with `/rp selfnick`, see the `[Self Nick]` section of `rpessentials-rp.toml`.
 
-## Nametag System
+# Nametag System
  
 Realistic behaviour for the name displayed above a player's head.
  
