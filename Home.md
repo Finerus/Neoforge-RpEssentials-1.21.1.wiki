@@ -4,4 +4,4 @@ This page will host all you need to learn about this mod and therefore use it to
 ***
 I'll let you head to the [first category](01.-Installation)! Hope you will like this wiki ^^ If you have any questions, any issues, or anything to say, you can reach out to me on the **[curseforge page](https://www.curseforge.com/minecraft/mc-mods/rp-essentials/comments)** or just **[here](https://github.com/Finerus/Neoforge-RpEssentials-1.21.1/issues)**.
 
-(For anyone wondering, the wiki for the 5.0.0 will be updated soon!)
+(Hi, updated wiki for 6.0.0 is planned, see you soon!)
